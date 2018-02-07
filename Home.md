@@ -1,4 +1,4 @@
-# Project Heimdall
+# Heimdall Mark I
 This project started many years ago when I first got into programming, at a competition called HackISU. My friend and I attempted to make a Raspberry Pi quadcopter that was controlled through bluetooth by a PS3 controller. We were new to programming, so we didn't implement a PID algorithm or even use a gyroscope to keep the copter level, so needless to say, it ended poorly. That was years ago, and since then I have gained enough experience to take another crack at it.
 
 # Goal
