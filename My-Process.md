@@ -1,0 +1,5 @@
+# My Process
+For my entire life, I have always succeeded best when I learn by doing something, as opposed to studying books and attempting to make sense of the text. That remained true for this project as I taught myself how to work with all these electronic components. I have prior experience with both the Raspberry Pi and the Arduino, but I have never made something this hardware intense, as it required many electrical components I had never even thought about before. As I may have already mentioned, this project has been a huge learning experience for me so far. I have learned more about electronics and machining than I ever could have imagined. This project has definitely inspired me to attempt more projects like it, and I wanted to take the time to describe my process of figuring things out in case someone is looking through this wondering how to make similar projects.
+
+# Credit 
+First and foremost, I should mention that a lot of the ideas, skills, and answers I got came from [Tim Lindquist](https://timee1994.weebly.com\)
