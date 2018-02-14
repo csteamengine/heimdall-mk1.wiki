@@ -1,4 +1,4 @@
-# Tim Lindquist [https://timee1994.weebly.com/](https://timee1994.weebly.com/)
+# [Tim Lindquist](https://timee1994.weebly.com/)
 * Designing the remote case.
 * Electrical advise and guidance
 * Inspiration for the project
