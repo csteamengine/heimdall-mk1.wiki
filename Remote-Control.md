@@ -26,7 +26,16 @@ Since this project requires a lot of pins on the Arduino to be used, I needed to
 9. The final step, assuming I can get the USB's to work, is to mount the screen and connect it to the Pi. To do this, I used the extra 4 mounting holes on the display (size M3.0) to screw some perf board rectangles to act as locks. The locks rotate to pinch the display onto the case. I connected the displays power input to the Pi, and powered the Pi from the battery packs. 
 10. Finally, I connected everything, and closed up the case to see if it worked as expected. To my surprise, everything seemed to be working perfectly! As an extra precaution, I wired the home button up to the Arduino's reset button, in case it decided to freeze during flight, I would be able to quickly reset it and get flying again. 
 
-TODO: Keep in mind, I have thus far been unable to wire a USB port to the dismantled Pi USB ports, so until that gets completed, I will have no FPV.
+TODO: Keep in mind, I have thus far been unable to wire a USB port to the dismantled Pi USB ports, so until that gets 
+completed, I will have no FPV.
+
+# Next Steps
+Here are some future goals I have for the controller.
+* Ability to capture pictures from the drone
+* Use QTRPi to add some touchscreen functionality to the display
+* Plug a USB drive into the controller and it automatically transfers any images or videos saved in the cache.
+* Receive and display and telemetry data from the drone
+
 TODO: Create and add wiring diagram
 
 # Price Breakdown
