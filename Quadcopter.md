@@ -6,9 +6,9 @@ For the flight control software, I am using a modified version of the MultiWii A
 
 TODO: Add links to these products
 # Parts
-* Arduino Nano
-* NRF24L01
-* MPU6050 Gyro
+* [Arduino Nano](https://www.amazon.com/gp/product/B0713XK923/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* [NRF24L01](https://www.amazon.com/gp/product/B06VSYJ7HN/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
+* [MPU6050 Gyro](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=sr_1_1?ie=UTF8&qid=1518621632&sr=8-1&keywords=mpu6050)
 * Perfboard
 * Various wires and jumper cables
 
