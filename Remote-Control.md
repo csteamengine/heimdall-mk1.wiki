@@ -3,9 +3,10 @@ For this project, I wanted to make the entire thing from scratch, and this meant
 
 TODO: Add links to these products
 # Parts
-* Arduino Nano
-* NRF24L01
-* MPU6050 Gyro
+* [Arduino Nano](https://www.amazon.com/gp/product/B0713XK923/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+* [NRF24L01](https://www.amazon.com/gp/product/B06VSYJ7HN/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
+* [MPU6050 Gyro](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=sr_1_1?ie=UTF8&qid=1518621632&sr=8-1&keywords=mpu6050)
+* [10000mAh Rechargeable Battery](https://www.amazon.com/gp/product/B0194WDVHI/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
 * Perfboard
 * Various wires and jumper cables
 * [Offbrand Wii Controller](https://www.amazon.com/gp/product/B004JKZUJI/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1)
@@ -16,9 +17,16 @@ Since this project requires a lot of pins on the Arduino to be used, I needed to
 1. The first thing I did, was get my hands on a cheap off brand Wii controller that I didn't feel bad about tearing apart. I tore it apart and inspected all the wires and circuit boards to try and figure out how everything on there worked. I realized that it used conductive silicon buttons, which would be too hard to reuse in my controller, so I mostly ended up ditching those and only using the joysticks and button caps. 
 2. Once I had the joysticks and button caps, I had a friend of mine 3d print the orange case for me, so that I could start mounting and testing buttons in it. 
 3. Before I started testing buttons, I wanted to make sure that the radio modules would work, so I wired two NRF24L01 modules up to two Arduino Nano's, and wrote a test script to make sure that I could get them to communicate. I simply passed the string 'Hello World!' from one module to the other, and printed it out on the screen. The wiring schematic that I originally found had me using the pins on the side of the Arduino for the MISO, MOSI, and SCK pins, but I found that I could instead use the set of 6 ISCP pins on the end of the Nano for those purposes, this freed up 3 pins for use with buttons.   
-4. I started by mounting the joysticks and soldering leads onto them for testing. I wrote a simple script to read the joysticks analog input 
+4. I started by mounting the joysticks and soldering leads onto them for testing. I wrote a simple script to read the joysticks analog input on pins A0-A3, and print it out on the screen.
+5. Once I finished reading the joystick input, I repeated the process for the rest of the buttons. To wire the buttons, all you need to do is wire one side of the button to ground, and the other side to a digital pin. In your code, set the pin mode to 'INPUT_PULLUP'. That way when the button is pushed, it will go from 1 to 0. So in your code, if the value is 0, the button is pushed.
+5. Now that I had wired all the buttons up, and tested all of them, I wanted to make sure that I could transmit the data from one Arduino to the other, and use that data to control the drone. At this point, I customized the MultiWii flight controller software to support the NRF24L01, and I also added the custom struct I had created to store the input button data. MultiWii comes with a configuration software so you can view the live data that the Arduino is receiving on your computer monitor. I started the software and verified that the throttle, pitch, roll, and yaw were all being transmitted successfully. **I did find that when monitoring the input of ~10 buttons and trying to send radio signals, the Arduino did not have enough power and it would freeze. To fix this I just wired the radio module up to the Raspberry Pi's 3.3v output. Also, make sure that the ground of the radio module is connected to the Arduino and the Raspberry Pi, so they have a common reference point.**
+6. Since the button input and radio transmission was working, the next thing to do was get the FPV system working with the two Raspberry Pi's. This part was incredibly easy, all I had to do was flash the EZ-Wifibroadcast image onto two different pi's and plug a camera into one of them. I then plugged the USB Wifi modules into each pi, and BOOM! I did go in and customize a few things about the FPV, but I will discuss that later.
+7. Next, I used a schematic my friend Tim designed to power the controller with a switch. Since the switch would not be able to handle the current required, the schematic uses a PMOS Mosfet to power the system on and off. It was during this stage, that I tore apart the battery pack and placed the cells into the case. I wired the cells to the switch circuit as well as a female micro usb port so that I could recharge them. I was able to stuff everything into the case, but didn't have the USB's wired up.
+8. I now had shoved everything into the case, but it was far from compact or organized. Not to mention, I hadn't wired any of the USB's up, so there was still work to do. I set about tearing the USB ports off of the pi, and once I got them off, I couldn't successfully wire a USB to the terminals no matter what I tried, so I assume I screwed something up during the disassembly. At this point, I have ordered a new Pi, and will try again once it arrives. 
+9. The final step, assuming I can get the USB's to work, is to mount the screen and connect it to the Pi. To do this, I used the extra 4 mounting holes on the display (size M3.0) to screw some perf board rectangles to act as locks. The locks rotate to pinch the display onto the case. I connected the displays power input to the Pi, and powered the Pi from the battery packs. 
+10. Finally, I connected everything, and closed up the case to see if it worked as expected. To my surprise, everything seemed to be working perfectly! As an extra precaution, I wired the home button up to the Arduino's reset button, in case it decided to freeze during flight, I would be able to quickly reset it and get flying again. 
 
-
+TODO: Keep in mind, I have thus far been unable to wire a USB port to the dismantled Pi USB ports, so until that gets completed, I will have no FPV.
 TODO: Create and add wiring diagram
 
 # Price Breakdown
