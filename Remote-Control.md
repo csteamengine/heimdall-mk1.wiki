@@ -10,6 +10,7 @@ TODO: Add links to these products
 * Perfboard
 * Various wires and jumper cables
 * [Offbrand Wii Controller](https://www.amazon.com/gp/product/B004JKZUJI/ref=oh_aui_detailpage_o03_s01?ie=UTF8&psc=1)
+* [3D Printed Case](https://github.com/timlindquist/Nintimdo-RP_3D_models)
 
 # Steps
 Since this project requires a lot of pins on the Arduino to be used, I needed to free up some space, so the first step was to solder the ISCP pins onto the Arduino to be used to control the radio module. This right off the bat freed up 5 pins, which I could now use for controlling ESC's, servos, or any other peripherals I wanted. The wiring diagram for the flight controller can be found below. I will update it as I make changes to it, or if I add another peripheral. In the meantime, the following instructions are the steps that I followed while attempting to create this controller.
