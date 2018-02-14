@@ -1,10 +1,9 @@
 # Quadcopter
-For the body of the quadcopter, I used a 3d printed frame that I designed, so that I could have a sleek, lightweight body to protect all the electronics. I added legs to the wings so that the drone was high enough up to attach the camera to the bottom. The 
+I have not had time to design the frame of the quadcopter yet, and as I don't have a 3D printer, I will likely just buy one for this version. I eventually plan to design a custom frame and print it myself, but other more important purchases must come first. I will probably eventually want to add a nicer camera, and improve upon the range of the system by integrating better wifi cards.
 
 # Flight Controller
 For the flight control software, I am using a modified version of the MultiWii Arduino program. I modified it so that I could send custom command through the radio modules, as well as output commands through the serial port which was connected to the Raspberry Pi FPV system. Some examples of custom commands I might want to send would be to take a snapshot, or pivot the camera up or down. 
 
-TODO: Add links to these products
 # Parts
 * [Arduino Nano](https://www.amazon.com/gp/product/B0713XK923/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 * [NRF24L01](https://www.amazon.com/gp/product/B06VSYJ7HN/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
