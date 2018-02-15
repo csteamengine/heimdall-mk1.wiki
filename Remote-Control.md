@@ -1,7 +1,7 @@
 # Remote Control
+![Remote Control](https://lh3.googleusercontent.com/Q-avzDcnQOT1t3rJqAZcaKSO-FIGuk5S3Revogxqb36jQcrH1GJ5YEb2sDPL3gTrGSg2OgylG5HvN64fPl4w_8P5lVyrO5hoA386R-twAamQhYL9uxGT0Tu8cIwGR1_xjgp0_2Tot1zoEBOluDfzb1E9rgjsI0nD_cFmuWyAZS5GiS118ebNXPitXY_2QEpOQURhUnVFRLNFkHQ7qtFj9PZ3EzjxvNGORAv7glWVK1rDUYWsFANu5fFoeOoL2MpsXOZQx2uiqhvS2M-dtBUDk20h4afXRxLPZvXz3rsxjYaq3nFHY-33tpDbN94I2fpt3xyEESI8kwNPpXGLCd0RH_tjJBdc1U1GCjKQT31vmfIGbNS0WZn6IF0BNqGtOFQ7o77l7AAd2hPmR13kD2KzUFgFQs3A_WPwEh6PXJEiw9PjtiPIodvYBKq-0DBuUnb-93di219pZue5Wy07JgIZxP_GXD2SzFlf8V5D2kJbXjvcBuOVuJ7xNutvYGcJszEveYX1nmGzRF-CVYnBbKb_grHxzjdoAZlIcKdUMVIFNn4wzDehwh7TMW3V6MnXFS1QD4yUloCwv_2yvp7ZlL3gGoQ0sFUJk8OxyqNdj8VcAhSyYzKF-2u5Gawciz4fWZUojo2D2Kn6iNZv5zN2_IdbO2p7ijtCX9QW=w1319-h989-no)
 For this project, I wanted to make the entire thing from scratch, and this meant making the remote control as well. A friend of mine recently completed a [Nintendo Switch look-alike build](https://timee1994.weebly.com/nintimdo-rp.html) using a Raspberry Pi, and his design inspired me. I decided to make my controller with the same case and display so that I could have [wireless FPV](https://github.com/csteamengine/customQuadcopter/wiki/FPV-System) as well as a comfortable design that was intuitive, and stylish. It has definitely occurred to me that flying a quadcopter with a regular video game joystick may not be the best method, but that might be an issue I tackle with Heimdall Mark II. 
 
-TODO: Add links to these products
 # Parts
 * [Arduino Nano](https://www.amazon.com/gp/product/B0713XK923/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 * [NRF24L01](https://www.amazon.com/gp/product/B06VSYJ7HN/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
@@ -36,7 +36,7 @@ completed, I will have no FPV.
 
 3. I removed the USB's and Ethernet jack from the pi, and I could not for the life of me get new female usb jacks wired up that the pi would recognize. I never actually found a solution to this problem, but I did get past it by cutting a usb extension cord and wiring it to the usb pins on the pi. I don't know why this worked and a regular female jack did not, but oh well. I will look into it again if I get a chance.
 
-4. Now that all the components are connected and installed in the case, the radio module no longer sends signals to the receiver. I still have not found out why this is happening, but my guess is that the module does not have enough power to send the signal, or there may be a short somewhere that I need to find. Will update when I find the solution.
+4. There were times in this process that the Arduino would stop sending data through serial or through radio, and I found that every single time, the issue was caused by a solder breaking, and a wire just floating there. This was easily fixed by soldering the wire back down. I more permanent solution to this problem would be to hot glue on top of the soldered parts, but I avoided that at first, in case I needed to rewire stuff. 
 
 # Next Steps
 Here are some future goals I have for the controller.
