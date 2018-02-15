@@ -29,6 +29,15 @@ Since this project requires a lot of pins on the Arduino to be used, I needed to
 TODO: Keep in mind, I have thus far been unable to wire a USB port to the dismantled Pi USB ports, so until that gets 
 completed, I will have no FPV.
 
+# Problems and Solutions
+1. I ran into a problem where the Arduino would freeze when I pressed a button that was wired to pin 11 or higher, and I had no clue why. I found that the issue was caused by the radio module trying to consume more power than the Arduino could reliably supply while it was monitoring all those buttons, so the Arduino would freeze. The solution was to power the radio module from the Raspberry Pi's 3.3v output and connect the ground to both the Pi and the Arduino, so they have a common reference point.
+
+2. I couldn't get the switch circuit to work with the PMOS Transistor, and I figured out that I incorrectly assumed the tabs on the end of a perf board go all the way through to the other side. The solution was to not assume that, and to directly connect the wires to the transistors gate, source and drain.
+
+3. I removed the USB's and Ethernet jack from the pi, and I could not for the life of me get new female usb jacks wired up that the pi would recognize. I never actually found a solution to this problem, but I did get past it by cutting a usb extension cord and wiring it to the usb pins on the pi. I don't know why this worked and a regular female jack did not, but oh well. I will look into it again if I get a chance.
+
+4. Now that all the components are connected and installed in the case, the radio module no longer sends signals to the receiver. I still have not found out why this is happening, but my guess is that the module does not have enough power to send the signal, or there may be a short somewhere that I need to find. Will update when I find the solution.
+
 # Next Steps
 Here are some future goals I have for the controller.
 * Ability to capture pictures from the drone
