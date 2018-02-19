@@ -10,7 +10,7 @@ For the quad, I decided to use an Arduino to act as the flight controller, that 
 # [Remote Control](https://github.com/csteamengine/heimdall-mk1/wiki/Remote-Control)
 The remote for this project was the part that I really wanted to get right. I wanted it to be similar to a Wii U or a Nintendo Switch, where it would have a nice big, built in touchscreen display to view the real-time flight video. The actual controls were handled by an Arduino which was connected to the same NRF24L01 radio module as the drone to ensure compatibility. I stole the buttons and joysticks out of a cheap off-brand wii controller to get a nice look and feel out of the controls. 
 
-# FPV
+# [FPV](https://github.com/csteamengine/heimdall-mk1/wiki/FPV-System)
 For the FPV system on this drone, I used the EZ-Wifibroadcast Raspberry Pi image along with the RPi camera and official display. EZ-Wifibroadcast uses USB wifi modules to transmit the video signals from one Pi to another Pi. The Pi with the camera is automatically configured to transmit, while the other Pi automatically receives and displays the video. There is some latency in this type of system, but that is not something I was too worried about. In the end, the drone broadcast the video over wifi to the controller which displayed it on the built in 7 inch display.
 
 # Finished product
