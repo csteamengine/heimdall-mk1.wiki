@@ -13,5 +13,7 @@ The remote for this project was the part that I really wanted to get right. I wa
 # [FPV](https://github.com/csteamengine/heimdall-mk1/wiki/FPV-System)
 For the FPV system on this drone, I used the EZ-Wifibroadcast Raspberry Pi image along with the RPi camera and official display. EZ-Wifibroadcast uses USB wifi modules to transmit the video signals from one Pi to another Pi. The Pi with the camera is automatically configured to transmit, while the other Pi automatically receives and displays the video. There is some latency in this type of system, but that is not something I was too worried about. In the end, the drone broadcast the video over wifi to the controller which displayed it on the built in 7 inch display.
 
+# [Credits](https://github.com/csteamengine/heimdall-mk1/wiki/Credits)
+
 # Finished product
 # Review
