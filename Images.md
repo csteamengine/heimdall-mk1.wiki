@@ -6,7 +6,7 @@
 ## Controller Test Video
 _Click the image below to view the video on YouTube_
 
-[![Controller Test](https://i.ytimg.com/an_webp/OmitNrb1s8s/mqdefault_6s.webp?du=3000&sqp=CLreq9QF&rs=AOn4CLDqv2ScvMDcyXuk0eXA3rFNQWHrgw)](https://www.youtube.com/watch?v=OmitNrb1s8s "Controller Test")
+[![Controller Test](https://github.com/csteamengine/heimdall-mk1/blob/master/controllergif.webp)](https://www.youtube.com/watch?v=OmitNrb1s8s "Controller Test")
 
 ## Other Images
 
