@@ -44,6 +44,14 @@ _[Complete Parts List](https://docs.google.com/spreadsheets/d/1fytfGpR3bMobjHAzq
 
 4. There were times in this process that the Arduino would stop sending data through serial or through radio, and I found that every single time, the issue was caused by a solder breaking, and a wire just floating there. This was easily fixed by soldering the wire back down. A more permanent solution to this problem would be to hot glue on top of the soldered parts, but I avoided that at first, in case I needed to rewire stuff. 
 
+5. Once I had everything installed and working, I found that the controller would overheat and lose the ability to display the video after about 10 minutes. To counteract this, I installed a small fan that was powered by the 5v and gnd pins of one of the usb slots. This extended the window that I was able to view the video drastically, as I have yet to see it overheat.
+
+6. I found that with the battery connected to the Pi, and the Arduino drawing power from the Pi's USB slot, that the Arduino would periodically lose power and fail to send the radio signals. This would be bad, as it would freeze on the last value sent to the drone. If the throttle was high, then it would remain high for several seconds until the Arduino woke back up. To fix this, I provided the Arduino with a direct 5v from the battery. This problem has not occurred since.
+
+7. I have noticed as I continuously screw and unscrew the standoffs that hold the top and bottom pieces of the case together, that the hot glue does not hold very well. I can't tighten the case up too much, or the standoff pull straight out of their mounts. To fix this, I will have to redesign the case, or replace the hot glue with something much stronger.
+
+8. Occasionally, the USB wifi stick fails to register with the Pi, and the video stream is not able to display. The only fix I have found for this, is unplugging the wifi card, plugging it back in, and restarting the controller. It may take several rounds of this to get it to register but it has always seemed to come back. Will continue searching for the permanent fix.
+
 # Next Steps
 Here are some future goals I have for the controller.
 * Ability to capture pictures from the drone
