@@ -5,12 +5,7 @@ I have not had time to design the frame of the quadcopter yet, and as I don't ha
 For the flight control software, I am using a modified version of the MultiWii Arduino program. I modified it so that I could send custom commands through the radio modules, as well as output commands through the serial port which was connected to the Raspberry Pi FPV system. Some examples of custom commands I might want to send would be to take a snapshot, or pivot the camera up or down. As the camera would be connected to the Pi, I would need to send radio commands from the controller to the drone's Arduino, which would then send the command to the pi. 
 
 # Parts
-* [Arduino Nano](https://www.amazon.com/gp/product/B0713XK923/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
-* [NRF24L01](https://www.amazon.com/gp/product/B06VSYJ7HN/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1)
-* [MPU6050 Gyro](https://www.amazon.com/MPU-6050-MPU6050-Accelerometer-Gyroscope-Converter/dp/B008BOPN40/ref=sr_1_1?ie=UTF8&qid=1518621632&sr=8-1&keywords=mpu6050)
-* Perfboard
-* Various wires and jumper cables
-* TODO: finish drone and finish parts list.
+[Full Parts List](https://docs.google.com/spreadsheets/d/190-H1HVt6vPPjZyW5QLHynLBkHEoMEI3d-EJzegHPew/edit?usp=sharing)
 
 # Steps
 Since this project requires a lot of pins on the Arduino to be used, I needed to free up some space, so the first step was to solder the ISCP pins onto the Arduino to be used to control the radio module. This right off the bat freed up 5 pins, which I could now use for controlling ESC's, servos, or any other peripherals I wanted. The wiring diagram for the flight controller can be found below. I will update it as I make changes to it, or if I add another peripheral.
