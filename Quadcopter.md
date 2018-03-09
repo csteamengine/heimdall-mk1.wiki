@@ -14,6 +14,9 @@ Since this project requires a lot of pins on the Arduino to be used, I needed to
 * Extendable/retractable landing gear
 * Pivotable Camera Mount
 * Frame Mounted LED Animations
+* Fold in wings for more compact transportation
+* Custom designed case that is buoyant and water resistant to protect the electronics inside.
+ 
 
 TODO: Create and add wiring diagram
 
