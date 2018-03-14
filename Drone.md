@@ -1,4 +1,4 @@
-# Quadcopter
+# Drone
 I have not had time to design the frame of the quadcopter yet, and as I don't have a 3D printer, I will likely just buy one for this version. I eventually plan to design a custom frame and print it myself, but other more important purchases must come first. I will eventually want to add a nicer camera, and improve upon the range of the system by integrating better wiFi cards.
 
 # Flight Controller
