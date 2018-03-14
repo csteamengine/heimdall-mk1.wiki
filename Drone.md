@@ -9,7 +9,8 @@ For the flight control software, I am using a modified version of the MultiWii A
 
 # Images
 [Images](https://photos.app.goo.gl/ATi1PnPaWswd6bAB3)
-
+# Schematic
+![Schematic](https://github.com/csteamengine/heimdall-mk1/blob/master/heimdallmk1_drone-schematic.png?raw=true)
 # Steps
 1. Since I had never used most of these modules before, this part of the project was definitely driven by the guess and check method. I started by hooking up the radio module to make sure that I would be able to wirelessly communicate between the remote and the drone at all. I started by experimenting with different setups, data packets and tunnels to see what would work best. I ended up creating a struct that could store all the data I needed. The remote then reads in all the control inputs, stores them in the struct object, and sends them to the drone. 
 2. I then modified the MultiWii flight control code to handle the NRF24L01 module, as well as the new struct that I created. Upon receiving a package, the struct is read and the throttle, roll, pitch, yaw and other button values are sent to the PID algorithm. 
@@ -38,5 +39,3 @@ With the BMP180 barometer module and the HMC5883L compass module, the drone has 
 * Frame Mounted LED Animations
 * Fold in wings for more compact transportation
 * Custom designed case that is buoyant and water resistant to protect the electronics inside.
- 
-TODO: Create and add wiring diagram
