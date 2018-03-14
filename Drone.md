@@ -39,9 +39,4 @@ With the BMP180 barometer module and the HMC5883L compass module, the drone has 
 * Fold in wings for more compact transportation
 * Custom designed case that is buoyant and water resistant to protect the electronics inside.
  
-
 TODO: Create and add wiring diagram
-
-# Price Breakdown
-
-# Images 
