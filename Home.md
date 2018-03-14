@@ -4,7 +4,7 @@ This project started many years ago when I first got into programming, at a comp
 # Goal
 My goal for this version, was to not only construct the quadcopter from scratch, but the remote controller as well. I wanted the quadcopter to be controlled with radio signals, and to also have a camera attached to broadcast real-time video. Also, I wanted the controller to be able to send those radio signals to the quadcopter, as well as receive the video stream and display it on an integrated 7 inch display.
 
-# [Quadcopter](https://github.com/csteamengine/heimdall-mk1/wiki/Quadcopter)
+# [Drone](https://github.com/csteamengine/heimdall-mk1/wiki/Quadcopter)
 For the quad, I decided to use an Arduino to act as the flight controller, that was connected to an NRF24L01 radio module to receive commands from the remote. I used an MPU6050 gyroscope to track yaw, pitch and roll, which was fed into a modified MultiWii flight control Arduino program. I modified the MultiWii program to use my custom radio commands being sent from the controller. MultiWii uses a PID algorithm to ensure the drone smoothly adjusts its orientation. Once each motors thrust had been calculated, the Arduino would tell the ESC's what to set each motor to. I plan to add in a magnetometer and barometer to implement position and altitude hold, as well as telemetry data via the MavLink protocol.
 
 # [Remote Control](https://github.com/csteamengine/heimdall-mk1/wiki/Remote-Control)
