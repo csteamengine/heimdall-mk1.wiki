@@ -10,7 +10,7 @@ For the flight control software, I am using a modified version of the MultiWii A
 # Images
 [Images](https://photos.app.goo.gl/ATi1PnPaWswd6bAB3)
 # Schematic
-![Schematic](https://github.com/csteamengine/heimdall-mk1/blob/master/heimdallmk1_drone-schematic.png?raw=true)
+![Schematic](https://github.com/csteamengine/heimdall-mk1/blob/master/heimdall-mk1_drone-schematic.png?raw=true)
 # PCB
 ![PCB TOP](https://github.com/csteamengine/heimdall-mk1/blob/master/heimdall-mk1_drone-pcb-top.png?raw=true)
 ![PCB BOTTOM](https://github.com/csteamengine/heimdall-mk1/blob/master/heimdall-mk1_drone-pcb-bottom.png?raw=true)
